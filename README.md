@@ -266,6 +266,8 @@ _Major updates and announcements are shown below. Scroll for full timeline._
 
 **[2026-02] ✅🌟(First Open Domain Memory & Action Benchmark)[MIND: Benchmarking Memory Consistency and Action Control in World Models](https://arxiv.org/abs/2602.08025)**
 
+[2026-12] ✅[Modo: An Open Simulator for Checking Whether Robot World Models Rank Policies Like Physics](https://github.com/CLICKPCLICK/modo-sim)
+
 [2026-10] ❌️[MultiWorldBench: Do Independently Controlled Views Describe One Shared World?](https://arxiv.org/abs/2610.11723)
 
 [2026-09] ❌️[OPIS: An Input-Grounded Benchmark for Multi-Object Memory in Video World Models](https://arxiv.org/abs/2609.35052)

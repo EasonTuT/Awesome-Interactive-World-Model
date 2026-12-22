@@ -665,6 +665,8 @@ _Major updates and announcements are shown below. Scroll for full timeline._
 
 [2026-06] ❌️[IOI: Decoupling Kinematics and Physics for Interactive World Models](https://arxiv.org/abs/2606.23296)
 
+[2026-04] ✅[Zero-shot World Models Are Developmentally Efficient Learners](https://arxiv.org/abs/2604.10333)
+
 [2026-03] ✅[RealWonder: Real-Time Physical Action-Conditioned Video Generation](https://arxiv.org/abs/2603.05449)
 
 ## Evaluation
